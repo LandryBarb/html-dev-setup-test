@@ -1,0 +1,15 @@
+@use "../../abstracts" as *;
+@use "../../base" as *;
+@use "../../helpers" as *;
+
+// z-indexes
+
+.site_navigation{
+  display: flex;
+  justify-content: space-between;
+  text-transform: uppercase;
+  font-family: var(--ff-primary-links);
+  font-weight: var(--fw-regular);
+  font-size: var(--step-2);
+  padding-block: var(--space-2);
+}

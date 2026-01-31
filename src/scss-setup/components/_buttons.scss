@@ -1,0 +1,51 @@
+
+.pushable{
+    display: inline-block;
+    --_btn-bg:transparent;
+    --_border-radius:1px;
+    --_btn-border:solid 2px var(--clr-blue-500);
+    --_btn-fs:var(--fs-body);
+    --_btn-ff:var(--ff-giga);
+    background-color:var(--_btn-bg) ;
+    border-radius: var(--_border-radius);
+    border:var(--_btn-border);
+    padding: 0;
+    cursor: pointer;
+    outline-offset: 4px;
+    transition: filter 250ms;
+     -webkit-tap-highlight-color: transparent;
+     user-select: none;
+    
+     
+}
+
+.front{
+    display: block;
+    padding: 12px 42px;
+    border-radius: var(--_border-radius);
+    font-size: var(--_btn-fs);
+    background-color: var(--clr-blue-900);
+    color: var(--clr-blue-200);
+    transform: translateY(-7px) translateX(-7px);
+    text-transform: uppercase;
+    font-family: var(--_btn-ff);
+
+    //hover state
+    will-change: transform;
+    transition: transform 600ms cubic-bezier(.3, .7, .4, 1);
+}
+.pushable:hover{
+    transition: filter 250ms;
+    filter: brightness(110%);
+}
+.pushable:hover .front{
+    transform: translateY(-7px);
+    transition: transform 250ms cubic-bezier(.3, .7, .4, 1.5);
+}
+.pushable:active .front{
+    transform: translateY(-2px);
+    transition: transform 34ms;
+}
+.pushable:focus:not(:focus-within){
+    outline: none;
+}

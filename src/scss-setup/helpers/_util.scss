@@ -1,0 +1,15 @@
+﻿
+.flow > *:where(:not(:first-child)) {
+    margin-block-start: var(--flow-space, 1em);
+}
+
+.sr-only {
+    position: absolute;
+    top: auto;
+    overflow: hidden;
+    clip: rect(1px 1px 1px 1px);
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    white-space: nowrap;
+}
